@@ -1,0 +1,44 @@
+﻿# Python / uv
+.venv/
+__pycache__/
+*.pyc
+*.pyo
+
+# Donnees
+arkindex_archelec/
+data/
+*.zip
+
+# Modeles entraines
+outputs/models/
+outputs/embeddings/
+outputs/*.parquet
+*.pkl
+*.joblib
+*.pt
+*.bin
+*.npz
+
+# Notebooks cache
+.ipynb_checkpoints/
+
+# IDE
+.idea/
+.vscode/
+
+# Outils de developpement
+.claude/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# LaTeX
+report/*.aux
+report/*.log
+report/*.out
+report/*.synctex.gz
+report/*.bbl
+report/*.blg
+report/*.toc
+
